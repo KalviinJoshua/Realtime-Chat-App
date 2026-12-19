@@ -66,15 +66,12 @@ NexusChat is a full-stack, real-time one-to-one messaging web application built 
 
 ## Application Screenshots
 
-> **Note:** Screenshots are not currently included in the repository. Replace the placeholders below with actual captures from your local or deployed instance.
-
-| Login & Registration | Chat Dashboard (Desktop) |
-| :---: | :---: |
-| ![Login Screen Placeholder](https://placehold.co/600x360?text=NexusChat+Login+Screen) | ![Dashboard Placeholder](https://placehold.co/600x360?text=NexusChat+Chat+Dashboard) |
-
-| Real-Time Messaging & Receipts | Profile Edit Modal |
-| :---: | :---: |
-| ![Messaging Placeholder](https://placehold.co/600x360?text=Real-Time+Messaging+%26+Receipts) | ![Profile Modal Placeholder](https://placehold.co/600x360?text=Profile+Settings+Modal) |
+| Feature | Screenshot |
+| :--- | :--- |
+| Login & Registration | ![Login & Registration](docs/screenshots/login-registration.png) |
+| Chat Dashboard | ![Chat Dashboard](docs/screenshots/chat-dashboard.png) |
+| Real-Time Messaging | ![Real-Time Messaging](docs/screenshots/realtime-messaging.png) |
+| Profile Settings | ![Profile Settings](docs/screenshots/profile-edit-modal.png) |
 
 ---
 
