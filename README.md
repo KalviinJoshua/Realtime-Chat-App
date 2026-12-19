@@ -4,10 +4,14 @@ NexusChat is a full-stack, one-to-one real-time messaging web application built 
 
 ---
 
-## Live Links
+## Live Demo & Deployment Links
 
-- **Repository:** [https://github.com/KalviinJoshua/Realtime-Chat-App](https://github.com/KalviinJoshua/Realtime-Chat-App)
-- **Live Frontend / Backend:** Not currently deployed in this repository (configured for Vercel + Render).
+| Resource | URL |
+| :--- | :--- |
+| **Live Frontend (Vercel)** | https://realtime-chat-app-beta-ten.vercel.app/ |
+| **Backend API (Render)** | https://nexuschat-api-r48z.onrender.com |
+| **API Health Check** | https://nexuschat-api-r48z.onrender.com/api/health |
+| **GitHub Repository** | https://github.com/KalviinJoshua/Realtime-Chat-App |
 
 ---
 
